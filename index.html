@@ -1,0 +1,15 @@
+<html>
+    <head></head>
+    <title>Convert, Search and Replace string</title>
+    <body>
+        <h1 id="a1"></h1>
+        <h1 id="a2"></h1>
+    </body>
+    <script>
+        var a="hello, my name is Harshini. Harshini is very good at everything. Harshini likes to crochet."
+        var Find=a.search("Harshini");
+        document.getElementById("a1").innerHTML=Find;
+        var b=a.replace(/Harshini/g,"Peppa Pig")
+        document.getElementById("a2").innerHTML=b;
+    </script>
+</html>
